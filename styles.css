@@ -2,6 +2,12 @@
     margin: 0;
     font-family: sans-serif;
 }
+*,
+*::before,
+*::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+html { scroll-behavior: smooth; }
+
 /* PALETA DE COLORES */
 :root{
     --primario-900 :#372010;
@@ -11,6 +17,10 @@
     --primario-100:#F2E6D9;
     --secundario:#326744;
     --acento:#F4AF25;
+}
+
+main{
+    background-color: #fff4e9;
 }
 /* =========================================== */
 /* ================ESTILOS DE HEADER ====================*/
@@ -134,8 +144,51 @@ h3{
     font-size: 5rem;
 }
 
+/* ESTILOS VIDEO */
+.video {
+  display: grid;
+  grid-template-columns: 1.3fr 1fr;
+  gap: 2rem;
+  align-items: center;
+  margin-top: 50px;
+  background-color: var(--primario-300);
+  padding: 20px;
+}
+.video p{
+    color: var(--primario-900);
+}
+.video h2{
+    color: var(--primario-900);
+}
+.video video {
+  width: 100%;
+  border-radius: 10px;
+}
+.video figcaption { font-size: .9rem; color: var(--primario-900); margin-top: .5rem; }
 
+.lista-check { list-style: none; margin-top: 1rem; }
+.lista-check li { padding-left: 1.8rem; position: relative; margin-bottom: .5rem; }
+.lista-check li::before {
+  content: "✔";
+  position: absolute;
+  left: 0;
+  color: var(--secundario);
+  font-weight: 700;
+}
 
+.btn {
+  display: inline-block;
+  padding: .7rem 1.4rem;
+  border: 2px solid transparent;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  text-align: center;
+  transition: background-color .2s, transform .2s;
+}
+
+.btn--borde { background-color: transparent; border-color: var(--secundario); color: var(--primario-700); text-decoration: none;}
+.btn--borde:hover { background-color: #2dd3645d; }
 
 
 
@@ -185,9 +238,8 @@ h3{
 
 .pie_pagina{
     background-color: var(--primario-900);
-  color: #CBD5E1;
-  padding: 2.5rem 0 1rem;
-  margin-top: 3rem;
+    color: #CBD5E1;
+    padding: 2.5rem 0 1rem;
 }
 .contenedor_pie_pag{
     display: grid;
