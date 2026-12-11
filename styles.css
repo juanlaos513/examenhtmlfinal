@@ -54,6 +54,106 @@
     color: var(--primario-100);
     
 }
+
+/* =========================================== */
+/* ================ESTILOS DE INICIO ====================*/
+/* =========================================== */
+
+.bannerprincipal{
+    background: linear-gradient(150deg,#48370eec 5% , #203b22); 
+    display: flex;
+    flex-direction: column;
+    align-items: center;      /* Centra los hijos horizontalmente */
+    text-align: center;       /* Centra el texto por dentro */
+    width: 100%;
+}
+.contenedor_todo{
+    display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 2rem;
+  align-items: center;
+}
+h1{
+    color: var(--primario-100);
+    margin-bottom: 20px;
+    margin-top: 80px;
+}
+p{
+    color: var(--primario-100);
+    margin-bottom: 90px;
+    margin-top: 40px;
+}
+.icono{
+    font-size: 9rem;
+  text-align: center;
+  filter: drop-shadow(0 10px 20px #00000055);
+}
+
+/* servicios estilos */
+.servicios{
+    background-color: #faf4ee;
+}
+.tarjetas{
+    display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 1.5rem;
+}
+.servicio{
+    background-color: var(--primario-100);
+  border-radius: var(--primario-500);
+  box-shadow: var(--secundario);
+  padding: 1.8rem 1rem;
+  text-align: center;
+  color: var(--primario-700);
+  border-top: 4px solid var(--turquesa);
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 /* =========================================== */
 /* ================ESTILOS DE FOOTER ====================*/
 /* =========================================== */
