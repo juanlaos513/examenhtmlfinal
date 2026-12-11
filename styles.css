@@ -90,24 +90,49 @@ p{
 }
 
 /* servicios estilos */
+
 .servicios{
-    background-color: #faf4ee;
+    background-color: #fff4e9;
+    text-align: center;
 }
+
 .tarjetas{
     display: grid;
   grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
   gap: 1.5rem;
 }
-.servicio{
-    background-color: var(--primario-100);
-  border-radius: var(--primario-500);
-  box-shadow: var(--secundario);
-  padding: 1.8rem 1rem;
-  text-align: center;
-  color: var(--primario-700);
-  border-top: 4px solid var(--turquesa);
+.servicios_titulo{
+    font-size: 2.5rem;
+    color: var(--primario-900);
+    padding-top: 30px;
 }
 
+.servicios_subtitulo{
+    font-size: 1rem;
+    color: var(--primario-700);
+}
+
+h3{
+ 
+    color: var(--secundario);
+    
+}
+.servicio{
+    background-color: var(--primario-100);
+    border: solid;
+    border-color: var(--primario-500);
+    border-radius: 20px;
+    box-shadow: var(--secundario);
+    padding: 1.8rem 1rem;
+    text-align: center;
+    border-top: 4px solid var(--secundario);
+    text-decoration: none;
+}
+
+.servicio:hover { text-decoration: none; transform: translateY(-4px); transition: transform .2s; }
+.servicio__icono { 
+    font-size: 5rem;
+}
 
 
 
