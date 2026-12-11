@@ -1,0 +1,78 @@
+*{
+    margin: 0;
+    font-family: sans-serif;
+}
+/* PALETA DE COLORES */
+:root{
+    --primario-900 :#372010;
+    --primario-700:#633021;
+    --primario-500:#986338;
+    --primario-300:#CEA37E;
+    --primario-100:#F2E6D9;
+    --secundario:#326744;
+    --acento:#F4AF25;
+}
+/* =========================================== */
+/* ================ESTILOS DE HEADER ====================*/
+/* =========================================== */
+.header{
+    background-color: var(--primario-900);
+    color: var(--primario-100);
+    position: sticky;
+}
+
+.contenedor_nav{
+    display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px 30px;    
+  flex-wrap: wrap;
+  gap: 1rem;
+  
+}
+
+.logo{
+    color: var(--primario-100);
+  font-size: larger;
+  font-weight: 800;
+  letter-spacing: .5px;
+  text-decoration: none;
+}
+.lista_nav{
+    list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: .3rem;
+  
+}
+
+.nav_link{
+    text-decoration: none;
+    padding: .45rem .8rem;
+    border-radius: 6px;
+    font-weight: 500;
+    color: var(--primario-100);
+    
+}
+/* =========================================== */
+/* ================ESTILOS DE FOOTER ====================*/
+/* =========================================== */
+
+.pie_pagina{
+    background-color: var(--primario-900);
+  color: #CBD5E1;
+  padding: 2.5rem 0 1rem;
+  margin-top: 3rem;
+}
+.contenedor_pie_pag{
+    display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 2rem;
+}
+.pie__copy {
+  text-align: center;
+  border-top: 1px solid #bbabab;
+  margin-top: 2rem;
+  padding-top: 1rem;
+  font-size: .85rem;
+}
