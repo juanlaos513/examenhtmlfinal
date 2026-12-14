@@ -82,6 +82,7 @@ main{
   grid-template-columns: 1.2fr 1fr;
   gap: 2rem;
   align-items: center;
+
 }
 h1{
     color: var(--primario-100);
@@ -104,12 +105,14 @@ p{
 .servicios{
     background-color: #fff4e9;
     text-align: center;
+    
 }
 
 .tarjetas{
     display: grid;
   grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
   gap: 1.5rem;
+  
 }
 .servicios_titulo{
     font-size: 2.5rem;
@@ -206,6 +209,10 @@ h3{
 .banner-pagina {
     background-color: var(--primario-300);
     text-align: justify;
+    
+}
+.contenedor{
+  margin-left: 20rem;
 }
 
 .contacto {
@@ -282,6 +289,68 @@ input:focus, select:focus, textarea:focus {
 
 
 
+/* =========================================== */
+/* ======== VISTAS INTERNAS (body.vista) ===== */
+/* =========================================== */
+.vista{ background-color:#fff4e9; min-height:100vh; display:flex; flex-direction:column; }
+.vista main{ flex:1; }
+.vista .header{ top:0; z-index:10; }
+.vista .nav_link:hover,
+.vista .nav_link[aria-current="page"]{ background-color:var(--primario-700); }
+
+/* Quita los márgenes grandes que dejaban el espacio en blanco */
+.vista main h1, .vista main h2, .vista main h3, .vista main p{ margin:0 0 .6rem; }
+.vista main p{ color:var(--primario-900); line-height:1.6; }
+
+.vista main .contenedor{ width:92%; max-width:1150px; margin:0 auto; }
+
+/* Banner (mismo degradado del inicio) */
+.vista .banner-pagina{ background:linear-gradient(150deg,#48370eec 5%,#203b22); padding:3rem 0; text-align:left; }
+.vista .banner-pagina h1{ color:var(--primario-100); font-size:2.3rem; }
+.vista .banner-pagina p{ color:var(--primario-100); margin-bottom:.3rem; }
+.vista .migas a{ color:var(--acento); }
+
+.vista .seccion{ margin:0; padding:3rem 0; }
+.vista .seccion--alterna{ background-color:var(--primario-300); }
+.vista main .seccion__titulo{ text-align:center; color:var(--primario-900); font-size:2rem; margin-bottom:2rem; }
+.grilla{ display:grid; grid-template-columns:repeat(auto-fit,minmax(230px,1fr)); gap:1.5rem; }
+
+/* Tarjetas */
+.tarjeta, .producto{ background-color:var(--primario-100); border:3px solid var(--primario-500); border-top:4px solid var(--secundario); border-radius:20px; }
+.tarjeta{ padding:1.6rem; }
+.tarjeta--borde{ border-left:6px solid var(--acento); }
+.vista .servicio, .producto__cuerpo{ display:flex; flex-direction:column; gap:.5rem; }
+.vista .servicio .btn{ margin-top:auto; }
+
+.producto{ overflow:hidden; display:flex; flex-direction:column; transition:transform .2s; }
+.producto:hover{ transform:translateY(-4px); }
+.producto__imagen{ background-color:var(--primario-300); font-size:4.5rem; text-align:center; padding:1.5rem 0; }
+.producto__cuerpo{ flex:1; padding:1.2rem; }
+.vista main .producto__categoria{ font-size:.85rem; color:var(--primario-500); margin:0; }
+.vista main .producto__precio{ font-size:1.3rem; font-weight:700; }
+.producto .btn{ margin-top:auto; }
+
+.btn{ border-radius:8px; text-decoration:none; }
+.btn--primario{ background-color:var(--secundario); color:var(--primario-100); }
+.btn--primario:hover{ background-color:var(--primario-700); }
+
+.miembro, .mensaje{ text-align:center; }
+.miembro__avatar{ width:90px; height:90px; margin:0 auto .8rem; border-radius:50%; background-color:var(--primario-300); font-size:2.8rem; display:grid; place-items:center; }
+.mensaje{ max-width:600px; margin:0 auto; }
+
+/* Contacto */
+.vista .contacto__info{ margin:0; }
+.vista .contacto__info h2, .vista .contacto__info h3, .vista .contacto__info p{ color:var(--primario-100); }
+.vista .contacto__info h3{ margin-top:1.2rem; }
+.vista .contacto__info address{ font-style:normal; line-height:2; }
+.vista .contacto__info a{ color:var(--acento); }
+.vista .formulario{ width:auto; height:auto; margin:0; border-radius:20px; }
+.vista .formulario h2{ color:var(--primario-900); }
+
+@media (max-width:768px){
+  .vista .contacto, .vista .fila{ grid-template-columns:1fr; }
+}
+.vista .mensaje h1{ color:var(--primario-900); }
 
 
 
