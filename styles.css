@@ -205,6 +205,7 @@ h3{
 
 .banner-pagina {
     background-color: var(--primario-300);
+    text-align: justify;
 }
 
 .contacto {
@@ -214,20 +215,27 @@ h3{
   align-items: start;
 }
 .contacto__info {
-  background-color: var(--azul-oscuro);
-  color: var(--blanco);
-  border-radius: var(--radio);
+  background-color: var(--secundario);
+  color: var(--primario-100);
+  border-radius: 20px;
   padding: 2rem;
+  margin-left: 16rem;
 }
 .contacto__info h2 { color: var(--blanco); }
 .contacto__info address { font-style: normal; line-height: 2; }
 .contacto__info a { color: var(--turquesa); }
 
-
+.seccion{
+    margin-top: 100px;
+}
 .formulario {
+    height: 30rem;
+    width: 40rem;
   background-color: var(--primario-100);
   padding: 2rem;
   border-radius: 10px;
+  margin-right: 40px;
+  margin-bottom: 90px;
 
 }
 .formulario--angosto { max-width: 460px; margin: 0 auto; }
