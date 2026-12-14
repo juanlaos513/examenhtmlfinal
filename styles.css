@@ -212,7 +212,10 @@ h3{
     
 }
 .contenedor{
-  margin-left: 20rem;
+  width: 92%;
+  max-width: 1150px;
+  margin-left: auto;
+  margin-right: auto;
 }
 
 .contacto {
